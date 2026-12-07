@@ -10,13 +10,13 @@
 
 ---
 
-## Why `daksha-sentinel`?
+## Overview
 
-Detecting electromagnetic counterparts to binary neutron star (BNS) mergers and measuring prompt Gamma-Ray Burst (GRB) polarization on low-Earth-orbit hard X-ray payloads requires uniting transient triage, Compton scattering polarimetry, and coded-aperture imaging into one deterministic, memory-safe engine — without legacy C++/Fortran/CFITSIO dependencies (`HEASoft`, `CFITSIO`, `cztimage`, `gfortran`).
+Identifying hard X-ray transients, measuring prompt Gamma-Ray Burst (GRB) polarization, and reconstructing coded-aperture sky maps from AstroSat CZTI telemetry requires combining active-veto light-curve screening, unclipped Compton scatter extraction, and mask deconvolution.
 
-`daksha-sentinel` compiles to a **single standalone pure-Rust binary** built on [`astrosat-fits`](https://github.com/meural-operator/astrosat-rs) and `rustfft`, linked solely against standard system libraries:
+`daksha-sentinel` implements all three stages in a **standalone ~3.3 MB Rust binary** built on [`astrosat-fits`](https://github.com/meural-operator/astrosat-rs) and `rustfft`, linked only against standard system libraries (no HEASoft, CFITSIO, or Fortran dependencies):
 
-- **All-Sky Two-Sided Quiescent CsI(Tl) Veto GRB Sentinel:** Multi-timescale (`1 s`, `5 s`, `20 s`) 4-quadrant trigger with integer-second frame-collision averaging and strict pre/post quiescent orbital wings, rejecting **`56/56` (`100%`)** of naive orbital false alarms (`50` South Atlantic Anomaly ramps + `6` isolated `~59 ms` timestamp-boundary collisions) across `157.3 ks` (`43.7 hr`) in **`4.85 s`** (**`28,430×` real time**).
+- **All-Sky Two-Sided Quiescent CsI(Tl) Veto GRB Sentinel:** Multi-timescale (`1 s`, `5 s`, `20 s`) 4-quadrant trigger with integer-second frame-collision averaging and strict pre/post quiescent orbital wings, rejecting **`56/56`** artifacts produced by a naive single-sided baseline (`50` South Atlantic Anomaly ramps + `6` isolated `~59 ms` timestamp-boundary collisions) across `157.3 ks` (`43.7 hr`) in **`4.85 s`** (`28,430×` real time).
 - **Unclipped Multi-Band Burst Recovery & GTI Forensics:** Constant-memory (`1 MB`) streaming with `O(log N)` binary-search epoch seeking over multi-GB `level2_bc.evt` files (`289 ms`), exposing and bypassing standard-pipeline Good Time Interval (GTI) rate screening that excised **both** bright prompt pulses of `GRB 180120A` (`[-2, +8] s` and `[+14, +23] s`).
 - **3D NIST-XCOM Klein–Nishina & Dual-Baseline Stokes Polarimetry (`100–380 keV`):** First-principles 3D CdZnTe Monte Carlo transport (`10^6` photons per spectrum using NIST XCOM attenuation with Cd `26.71 keV` / Te `31.81 keV` K-edges and full Leg-2 photo + secondary Compton attenuation) calibrating edge ($\mu_{100,\mathrm{edge}} = 0.342$) vs. diagonal ($\mu_{100,\mathrm{diag}} = 0.542$) responses, paired with 4-parameter orthogonal dual-baseline Stokes fitting (`B_edge`, `B_diag`) eliminating `cos(4φ)` charge-sharing bias, exact Laplace-marginalized 2D Bayes Factor, and finite-$T_B$ $\mathrm{MDP}_{99}$.
 - **Memory-Safe `4×` Fourier-Oversampled `BalCC` + Iterative CLEAN Imaging:** Pure-Rust 2D coded-aperture reconstruction on ISRO's official `64 × 64` tantalum mask with verified `Q2/Q3` hardware registration (`δy = −1` pixel), delivering sub-pixel **`1.8'`** Crab astrometry, **`1.47×`** CLEAN sidelobe suppression, and **`18.9σ`** recovery of **`GX 339–4`** (`ObsID 9000004222`) where legacy C++ `cztimage` crashes with a segmentation fault.
@@ -101,7 +101,7 @@ Anchored on archival non-SAA Veto background (`1,572 ± 186 counts s⁻¹`, symm
 | **`1.0 s` Short/Medium GRB** (Matched) | `2.49 × 10⁻⁷` | `1.67 × 10⁻⁷` | `1.49×` | `1.22×` | `1.82×` | `~3.5×` |
 | **`5.0 s` Long GRB** (Matched) | `5.45 × 10⁻⁷` | `3.53 × 10⁻⁷` | `1.54×` | `1.24×` | `1.92×` | `~3.6×` |
 
-### 3. Flight Science Showcase Figures
+### 3. Selected Validation Figures
 
 | Blind Discovery & Unclipped Recovery of `GRB 180120A` | `100–380 keV` Dual-Baseline Compton Polarimetry |
 | :---: | :---: |
