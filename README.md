@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="daksha-sentinel — Pure-Rust ISRO AstroSat CZTI &amp; Daksha GRB Sentinel, Compton Polarimeter, and Coded-Mask Sky Imager" width="100%">
+  <img src="assets/banner.svg" alt="daksha-sentinel — Pure-Rust ISRO AstroSat CZTI &amp; Daksha GRB Sentinel, Compton Polarimeter, and Coded-Mask Sky Imager" width="100%">
 </p>
 
 <h1 align="center"><code>daksha-sentinel</code></h1>
