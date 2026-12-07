@@ -1,0 +1,30 @@
+name: Feature Request
+description: Propose a GRB transient, Compton polarimetry, coded-mask imaging, or Daksha mission capability
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - All-sky GRB / short-transient triggering
+        - Compton polarimetry / off-axis mass-model response
+        - 2D coded-aperture imaging / deconvolution
+        - Daksha mission / GW counterpart trade modeling
+        - Attitude quaternion / sky-frame PA rotation
+        - CLI / verification / documentation
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Scientific use case or workflow gap
+      description: What AstroSat CZTI, Daksha, or multi-messenger analysis capability does this enable?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed CLI / library / physics design
+      description: Suggested flags, API signatures, or references to ISRO / astrophysical literature.

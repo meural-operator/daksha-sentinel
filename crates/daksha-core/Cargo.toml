@@ -1,0 +1,21 @@
+[package]
+name = "daksha-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+readme.workspace = true
+description = "Core pure-Rust all-sky GRB sentinel, 3D NIST-XCOM 100-380 keV Compton polarimeter, 2D coded-aperture sky imager, and Daksha BNS trade engine"
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+astrosat-fits.workspace = true
+anyhow.workspace = true
+num-complex.workspace = true
+rustfft.workspace = true
+serde.workspace = true
+tracing.workspace = true

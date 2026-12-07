@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use daksha-sentinel in academic research, GRB pipelines, or high-energy transient studies, please cite it using this metadata."
+title: "daksha-sentinel"
+version: "0.1.0"
+date-released: "2026-12-07"
+type: software
+license:
+  - MIT
+  - Apache-2.0
+repository-code: "https://github.com/meural-operator/daksha-sentinel"
+url: "https://github.com/meural-operator/daksha-sentinel"
+abstract: >-
+  Pure-Rust autonomous all-sky Gamma-Ray Burst (GRB) sentinel, 3D NIST-XCOM
+  100-380 keV Compton scattering polarimeter with orthogonal dual-baseline
+  Stokes inference and Laplace-marginalized Bayes Factors, 4x Fourier-oversampled
+  2D coded-aperture sky imager (BalCC + Iterative CLEAN), and real-background
+  ISRO Daksha BNS counterpart trade engine validated on archival ISRO AstroSat
+  CZTI telemetry.
+keywords:
+  - astrosat
+  - daksha
+  - czti
+  - gamma-ray-burst
+  - compton-polarimetry
+  - coded-aperture-imaging
+  - x-ray-astronomy
+  - rust
+authors:
+  # TODO: replace with full given-names / family-names / orcid before JOSS / Zenodo DOI minting
+  - name: "meural-operator"

@@ -1,0 +1,24 @@
+[package]
+name = "daksha-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+readme.workspace = true
+description = "Standalone pure-Rust CLI for daksha-sentinel: all-sky GRB detection, 100-380 keV Compton polarimetry, and 2D coded-aperture sky imaging"
+keywords.workspace = true
+categories.workspace = true
+
+[[bin]]
+name = "daksha-sentinel"
+path = "src/main.rs"
+
+[dependencies]
+daksha-core.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+serde_json.workspace = true
+tracing-subscriber.workspace = true

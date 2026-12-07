@@ -1,0 +1,55 @@
+name: Bug Report
+description: Report a bug, numerical discrepancy, or FITS/imaging/polarimetry defect in daksha-sentinel
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for reporting an issue in `daksha-sentinel`. Please share reproducible details below.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component / Engine
+      options:
+        - CsI Veto GRB Sentinel & T90 (`grb_sentinel`)
+        - 100-380 keV Compton Polarimetry & Klein-Nishina MC (`polarimetry`)
+        - 2D Coded-Aperture Sky Imaging / BalCC + CLEAN (`imaging`)
+        - Daksha BNS Sensitivity Trade Study (`grb_sentinel`)
+        - FITS streaming / CALDB I/O (`io`)
+        - CLI / verification script / CI build
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "`daksha-sentinel --version` & Rust version"
+      placeholder: "e.g., daksha-sentinel 0.1.0, rustc 1.88.0"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating System
+      placeholder: "e.g., Ubuntu 24.04 x86_64, macOS 15 arm64, Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe observed vs. expected physics/numerical output or verification mismatch.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproducible command / ObsID / FITS details
+      render: bash
+      placeholder: "daksha-sentinel self-test"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Command output / error logs
+      render: text
