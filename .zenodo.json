@@ -6,7 +6,9 @@
   "description": "Standalone pure-Rust autonomous all-sky Gamma-Ray Burst sentinel, 3D NIST-XCOM Klein-Nishina dual-baseline Stokes 100-380 keV Compton polarimeter, 4x Fourier-oversampled 2D coded-aperture BalCC + CLEAN sky imager, and symmetric real-background ISRO Daksha BNS counterpart trade engine.",
   "creators": [
     {
-      "name": "meural-operator"
+      "name": "Musale, Ashish Madhukar",
+      "affiliation": "Defence Institute of Advanced Technology (DIAT), Pune",
+      "orcid": "0009-0007-4408-7688"
     }
   ],
   "keywords": [
