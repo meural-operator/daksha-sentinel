@@ -8,6 +8,12 @@
   <strong>Pure-Rust autonomous all-sky Gamma-Ray Burst sentinel, 3D NIST-XCOM 100–380 keV Compton scattering polarimeter, and 2D coded-aperture sky imager for ISRO AstroSat CZTI &amp; Daksha.</strong>
 </p>
 
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.25067498"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25067498.svg" alt="DOI"></a>
+  <a href="https://github.com/meural-operator/daksha-sentinel/actions/workflows/ci.yml"><img src="https://github.com/meural-operator/daksha-sentinel/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="LICENSE-MIT"><img src="https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-blue.svg" alt="License: MIT OR Apache-2.0"></a>
+</p>
+
 ---
 
 ## Overview
@@ -162,6 +168,24 @@ DAKSHA_DATA_ROOT=/path/to/astrosat/data ./scripts/verify_all.sh
 ## Acknowledgments
 
 This project builds upon public observations, calibration data, and published methodologies from the **Indian Space Research Organisation (ISRO)** AstroSat mission, the **Indian Space Science Data Centre (ISSDC)**, the **CZTI Payload Operations Centre** (IUCAA, TIFR, PRL, and VSSC), the **Daksha High Energy Transients Mission** team (Bhalerao et al. 2024), the AstroSat CZTI polarimetry group (Chattopadhyay et al. 2014, 2022; Vadawale et al. 2018), **Fermi GBM / GCN** (`GCN 22367 / 22370`), and the **NIST XCOM** photon cross-sections database.
+
+---
+
+## Citation
+
+If you use `daksha-sentinel` in academic work, GRB pipelines, or high-energy transient studies, please cite it using [CITATION.cff](CITATION.cff) or the Zenodo archival record (Concept DOI [`10.5281/zenodo.25067498`](https://doi.org/10.5281/zenodo.25067498); `v0.1.1` DOI [`10.5281/zenodo.25067499`](https://doi.org/10.5281/zenodo.25067499)):
+
+```bibtex
+@software{musale2026dakshasentinel,
+  author       = {Musale, Ashish Madhukar},
+  title        = {daksha-sentinel: Pure-Rust All-Sky GRB Sentinel, 100-380 keV Compton Polarimeter, and 2D Coded-Aperture Sky Imager for ISRO AstroSat CZTI \& Daksha},
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v0.1.1},
+  doi          = {10.5281/zenodo.25067498},
+  url          = {https://doi.org/10.5281/zenodo.25067498}
+}
+```
 
 ---
 
