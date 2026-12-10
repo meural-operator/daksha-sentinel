@@ -1,6 +1,6 @@
 {
   "title": "daksha-sentinel: Pure-Rust All-Sky GRB Sentinel, 100-380 keV Compton Polarimeter, and 2D Coded-Aperture Sky Imager for ISRO AstroSat CZTI & Daksha",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "upload_type": "software",
   "license": "MIT",
   "description": "Standalone pure-Rust autonomous all-sky Gamma-Ray Burst sentinel, 3D NIST-XCOM Klein-Nishina dual-baseline Stokes 100-380 keV Compton polarimeter, 4x Fourier-oversampled 2D coded-aperture BalCC + CLEAN sky imager, and symmetric real-background ISRO Daksha BNS counterpart trade engine.",
