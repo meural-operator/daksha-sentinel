@@ -177,7 +177,7 @@ If you use `daksha-sentinel` in academic work, GRB pipelines, or high-energy tra
 
 ```bibtex
 @software{musale2026dakshasentinel,
-  author       = {Musale, Ashish Madhukar},
+  author       = {Musale, Ashish},
   title        = {daksha-sentinel: Pure-Rust All-Sky GRB Sentinel, 100-380 keV Compton Polarimeter, and 2D Coded-Aperture Sky Imager for ISRO AstroSat CZTI \& Daksha},
   year         = 2026,
   publisher    = {Zenodo},
